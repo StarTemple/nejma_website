@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nejma Nefertiti | Links</title>
-<meta name="description" content="Nejma Nefertiti, Queen Pharaoh. Brooklyn Hip Hop. Watch the HERS official video premiere on Dec 18, stream and buy the album Method To My Madness M.T.M.M., discover Maroon Couture, and book shows.">
+<meta name="description" content="Nejma Nefertiti, Queen Pharaoh. Brooklyn Hip Hop. Stream and buy the new single HERS, watch the official video premiere on Dec 18, stream and buy the album Method To My Madness M.T.M.M., discover Maroon Couture, and book shows.">
 <meta name="author" content="Nejma Nefertiti">
 <link rel="canonical" href="https://nejmanefertiti.com/links/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nejma Nefertiti | Links">
-<meta property="og:description" content="Queen Pharaoh. Brooklyn Hip Hop. HERS official video premieres Dec 18. Music, vinyl and fashion.">
+<meta property="og:description" content="Queen Pharaoh. Brooklyn Hip Hop. New single HERS out now, official video Dec 18. Music, vinyl and fashion.">
 <meta property="og:url" content="https://nejmanefertiti.com/links/">
 <meta property="og:image" content="https://nejmanefertiti.com/links/mtmm-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -46,12 +46,10 @@ a{color:inherit;text-decoration:none}
 .buy:hover{opacity:.88}
 .btn.feature{border-color:var(--gold);border-width:1.5px}
 .shoe{width:58px;height:auto;border-radius:6px;flex-shrink:0}
-.btn.presave{border-color:#ff4fa3;color:#ff4fa3;font-weight:600;margin-bottom:11px}
-.btn.presave:hover{background:#ff4fa3;border-color:#ff4fa3;color:#fff}
-.btn.hers{background:#ff4fa3;border-color:#ff4fa3;color:#fff;margin-bottom:14px}
-.btn.hers:hover{background:#ff6db3;border-color:#ff6db3}
-.hers-art{width:58px;height:58px;border-radius:6px;flex-shrink:0}
-.hers-text{display:block;text-align:left;line-height:1.3}
+.buy.pink{background:#ff4fa3;color:#fff}
+.buy.pink:hover{opacity:1;background:#ff6db3}
+.premiere{display:block;border:1.5px solid #ff4fa3;color:#ff4fa3;border-radius:9px;padding:12px;text-align:center;font-weight:500;font-size:16px;margin-bottom:9px;transition:background .2s,color .2s}
+.premiere:hover{background:#ff4fa3;color:#fff}
 svg{width:19px;height:19px;flex-shrink:0;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:360px){.stream a{font-size:13.5px;gap:5px;padding:11px 4px;white-space:nowrap}.stream svg{width:16px;height:16px}}
 .social{display:flex;justify-content:center;gap:26px;margin-top:30px}
@@ -67,13 +65,22 @@ footer{text-align:center;font-size:11px;color:var(--muted);margin-top:30px;lette
   <h1>NEJMA NEFERTITI</h1>
   <p class="tag">Queen Pharaoh. Brooklyn Hip Hop.</p>
 
-  <!-- PRE-SAVE BUTTON: on Dec 11 change the text to "Listen to HERS" and point the link to the Spotify track -->
-  <a class="btn presave" href="https://open.spotify.com/track/1o8NFaTcIz9fefzgFWrON8?si=c1e9ddd7bb2b48d4" target="_blank" rel="noopener">Listen to HERS</a>
-
-  <!-- HERS BUTTON: to change the wording later, edit only the text on the line marked BUTTON TEXT -->
-  <a class="btn hers" href="https://youtu.be/lBrOFQybCNw" target="_blank" rel="noopener"><span><img class="hers-art" src="hers-cover-art.jpg" alt="HERS cover art by Nejma Nefertiti" width="58" height="58"><span class="hers-text">
-    HERS - Official Video Premiere, Dec 18 <!-- BUTTON TEXT -->
-  </span></span></a>
+  <!-- HERS SINGLE BLOCK. After Dec 18, change the premiere button text to "Watch the Official Video" -->
+  <section class="album" aria-label="Latest single">
+    <div class="album-head">
+      <img src="hers-cover-art.jpg" alt="HERS single cover art by Nejma Nefertiti" width="76" height="76">
+      <div>
+        <div class="label">LATEST SINGLE</div>
+        <div class="album-title">HERS</div>
+      </div>
+    </div>
+    <a class="buy pink" href="https://nejmanefertiti.bandcamp.com/track/hers" target="_blank" rel="noopener">Buy on Bandcamp</a>
+    <a class="premiere" href="https://youtu.be/lBrOFQybCNw" target="_blank" rel="noopener">Official Video Premiere, Dec 18</a>
+    <div class="stream">
+      <a href="https://open.spotify.com/track/1o8NFaTcIz9fefzgFWrON8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.8c3-.8 6.2-.4 8.7.9M8 16c2.4-.6 4.8-.3 6.8.7"/></svg>Spotify</a>
+      <a href="https://music.apple.com/us/album/hers-single/6839654886" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Apple Music</a>
+    </div>
+  </section>
 
   <section class="album" aria-label="Latest album">
     <div class="album-head">
