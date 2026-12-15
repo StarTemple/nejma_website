@@ -250,6 +250,16 @@
   .la-buttons a.la-pink:hover{background:#ff6db3;border-color:#ff6db3;color:#fff;}
   .la-buttons a.la-pink-out{border-color:#ff4fa3;color:#ff4fa3;font-weight:600;padding:14px 16px;}
   .la-buttons a.la-pink-out:hover{background:#ff4fa3;border-color:#ff4fa3;color:#fff;}
+  .vote-strip{max-width:600px;margin:0 auto;padding:44px 5vw 0;}
+  .vote-card{display:block;background:#0c0904;border:1px solid var(--gold);padding:22px 24px 20px;transition:border-color .2s,background .2s;}
+  .vote-card:hover{border-color:var(--gold-bright);background:#14100a;}
+  .vote-card span{display:block;}
+  .vc-top{font-size:.74rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#4ab3a3;}
+  .vc-for{font-size:.72rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:14px;}
+  .vc-quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.6rem,4.6vw,2.1rem);line-height:1.15;color:var(--ink);margin-top:6px;}
+  .vc-quote em{color:#dc3a2c;}
+  .vc-foot{display:flex!important;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--gold);margin-top:16px;padding-top:13px;font-size:.92rem;}
+  .vc-cta{font-size:.74rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);white-space:nowrap;}
   .platform-row{
     display:flex;flex-wrap:wrap;gap:0;margin-top:28px;
   }
@@ -613,6 +623,16 @@
     <a class="btn solid" href="https://www.youtube.com/watch?v=LmnZsaNGDaY" target="_blank" rel="noopener">Watch Now</a>
   </div>
 </header>
+
+<!-- UNSTOPPABLE PROJECT VOTE CARD: same link every round, no dates to update. To remove it, delete from this comment through the closing </div> below. -->
+<div class="vote-strip">
+  <a class="vote-card" href="https://unstoppable-project.org/2026/nejma-3dce" target="_blank" rel="noopener">
+    <span class="vc-top">Unstoppable Project</span>
+    <span class="vc-for">Vote for Nejma Nefertiti</span>
+    <span class="vc-quote">Help me take my story to <em>Rolling Stone</em>.</span>
+    <span class="vc-foot"><span>One free vote every day</span><span class="vc-cta">Vote now &rarr;</span></span>
+  </a>
+</div>
 
 <div class="divider">
   <div class="rule"></div>
