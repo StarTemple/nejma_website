@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#0e0d0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Jost:wght@400;500&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MusicGroup","name":"Nejma Nefertiti","url":"https://nejmanefertiti.com","genre":"Hip Hop","foundingLocation":"Brooklyn, New York",
 "sameAs":["https://open.spotify.com/artist/1xPqTnYL7I4ZrXMnW8cGSv","https://music.apple.com/us/artist/nejma-nefertiti/1353037061","https://nejmanefertiti.bandcamp.com","https://www.youtube.com/@NejmaNefertiti","https://www.instagram.com/nejmanefertiti/","https://www.tiktok.com/@nejmanefertiti","https://soundcloud.com/nejmanefertiti"]}
@@ -50,6 +50,15 @@ a{color:inherit;text-decoration:none}
 .buy.pink:hover{opacity:1;background:#ff6db3}
 .premiere{display:block;border:1.5px solid #ff4fa3;color:#ff4fa3;border-radius:9px;padding:12px;text-align:center;font-weight:500;font-size:16px;margin-bottom:9px;transition:background .2s,color .2s}
 .premiere:hover{background:#ff4fa3;color:#fff}
+.vote{display:block;background:#0c0904;border:1.5px solid var(--gold);border-radius:14px;padding:16px 18px 15px;margin-bottom:14px;transition:border-color .2s,background .2s}
+.vote:hover{border-color:#e0bf80;background:#14100a}
+.vote span{display:block}
+.v-top{font-size:12px;font-weight:500;letter-spacing:2.2px;color:#4ab3a3}
+.v-for{font-size:11px;font-weight:500;letter-spacing:3px;color:var(--gold);margin-top:12px}
+.v-quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:25px;line-height:1.15;color:var(--cream);margin-top:5px}
+.v-quote em{color:#dc3a2c}
+.v-foot{display:flex!important;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--gold);margin-top:14px;padding-top:11px;font-size:14px}
+.v-cta{font-size:12px;font-weight:500;letter-spacing:2px;color:var(--gold);white-space:nowrap}
 svg{width:19px;height:19px;flex-shrink:0;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:360px){.stream a{font-size:13.5px;gap:5px;padding:11px 4px;white-space:nowrap}.stream svg{width:16px;height:16px}}
 .social{display:flex;justify-content:center;gap:26px;margin-top:30px}
@@ -64,6 +73,14 @@ footer{text-align:center;font-size:11px;color:var(--muted);margin-top:30px;lette
   <img class="photo" src="nejma-photo.jpg" alt="Nejma Nefertiti" width="104" height="104">
   <h1>NEJMA NEFERTITI</h1>
   <p class="tag">Queen Pharaoh. Brooklyn Hip Hop.</p>
+
+  <!-- UNSTOPPABLE PROJECT VOTE CARD: same link every round, no dates to update. To remove it, delete these 7 lines. -->
+  <a class="vote" href="https://unstoppable-project.org/2026/nejma-3dce" target="_blank" rel="noopener">
+    <span class="v-top">UNSTOPPABLE PROJECT</span>
+    <span class="v-for">VOTE FOR NEJMA</span>
+    <span class="v-quote">Help me take my story to <em>Rolling Stone</em>.</span>
+    <span class="v-foot"><span>One free vote every day</span><span class="v-cta">VOTE NOW &rarr;</span></span>
+  </a>
 
   <!-- HERS SINGLE BLOCK. After Dec 18, change the premiere button text to "Watch the Official Video" -->
   <section class="album" aria-label="Latest single">
