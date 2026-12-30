@@ -250,6 +250,16 @@
   .la-buttons a.la-pink:hover{background:#ff6db3;border-color:#ff6db3;color:#fff;}
   .la-buttons a.la-pink-out{border-color:#ff4fa3;color:#ff4fa3;font-weight:600;padding:14px 16px;}
   .la-buttons a.la-pink-out:hover{background:#ff4fa3;border-color:#ff4fa3;color:#fff;}
+  .latest-album.has-vinyl{flex-wrap:wrap;}
+  @media(min-width:561px){.latest-album.has-vinyl .la-info{flex:1 1 0;min-width:0;}}
+  .la-vinyl{flex:0 0 100%;display:flex;align-items:center;flex-wrap:wrap;gap:14px 16px;margin-top:4px;padding-top:20px;border-top:1px solid rgba(201,161,90,.35);text-align:left;}
+  .la-vinyl img{width:72px;height:72px;flex-shrink:0;display:block;border:1px solid var(--line);}
+  .la-vinyl-info{flex:1 1 150px;min-width:0;}
+  .la-vinyl-label{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);}
+  .la-vinyl-title{display:block;margin-top:4px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:1.25rem;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);}
+  .la-vinyl-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--gold);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-bright);transition:background .2s,color .2s;}
+  .la-vinyl-btn:hover{background:var(--gold);color:#0b0a08;}
+  @media(max-width:560px){.la-vinyl{flex:none;width:100%;}.la-vinyl-btn{flex:1 0 100%;}}
   .vote-strip{max-width:600px;margin:0 auto;padding:44px 5vw 0;}
   .vote-card{display:block;background:#0c0904;border:1px solid var(--gold);padding:22px 24px 20px;transition:border-color .2s,background .2s;}
   .vote-card:hover{border-color:var(--gold-bright);background:#14100a;}
@@ -662,7 +672,7 @@
       </div>
     </div>
   </div>
-  <div class="latest-album">
+  <div class="latest-album has-vinyl">
     <img src="links/mtmm-cover.jpg" alt="Method To My Madness M.T.M.M. album cover" width="140" height="140" loading="lazy">
     <div class="la-info">
       <span class="la-label">Latest album</span>
@@ -674,6 +684,14 @@
           <a href="https://music.apple.com/us/album/method-to-my-madness-m-t-m-m/1879454190" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Apple Music</a>
         </div>
       </div>
+    </div>
+    <div class="la-vinyl">
+      <img src="links/goddess-vinyl-cover.jpg" alt="Goddess 12 inch vinyl single cover art by HaStyle Art, Nejma Nefertiti flying past the pyramids" width="72" height="72" loading="lazy">
+      <div class="la-vinyl-info">
+        <span class="la-vinyl-label">Also on vinyl</span>
+        <span class="la-vinyl-title">Goddess 12&quot; Vinyl</span>
+      </div>
+      <a class="la-vinyl-btn" href="https://elasticstage.com/nejmanefertiti/releases/goddess-singleep" target="_blank" rel="noopener">Get the Vinyl</a>
     </div>
   </div>
   <div class="music-embed" style="max-width:600px;margin:0 auto;">
